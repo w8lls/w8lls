@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="62" viewBox="0 0 428 62">
+  <title>ПРОЕКТЫ</title>
+  <rect x="1" y="1" width="426" height="60" rx="8" fill="#0c1230" stroke="#313963" stroke-width="2"/>
+  <path fill="#171f42" d="M288 2h30l-38 58h-30zM324 2h30l-38 58h-30zM360 2h8l-38 58h-8z"/>
+  <g transform="translate(22 16)" fill="#ff5159"><path d="M0 3h12l4 4h14v4H4L0 23zM6 13h27l-5 15H1z"/></g>
+  <text x="71" y="39" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="21" letter-spacing="2.2" fill="#fff3d4">ПРОЕКТЫ</text>
+  <path d="M380 40l18-18m-16 0h16v16" stroke="#ff5159" fill="none" stroke-width="4"/>
+</svg>

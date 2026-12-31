@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="62" viewBox="0 0 428 62">
+  <title>TELEGRAM</title>
+  <rect x="1" y="1" width="426" height="60" rx="8" fill="#0c1230" stroke="#313963" stroke-width="2"/>
+  <path fill="#171f42" d="M288 2h30l-38 58h-30zM324 2h30l-38 58h-30zM360 2h8l-38 58h-8z"/>
+  <g transform="translate(22 16)" fill="#73dafa"><path d="M0 14L32 1l-5 28-11-8-6 5 1-8L26 6 8 16z"/></g>
+  <text x="71" y="39" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="21" letter-spacing="2.2" fill="#fff3d4">TELEGRAM</text>
+  <path d="M380 40l18-18m-16 0h16v16" stroke="#73dafa" fill="none" stroke-width="4"/>
+</svg>
